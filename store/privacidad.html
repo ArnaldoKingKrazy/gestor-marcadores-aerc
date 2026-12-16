@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad — Gestor de Marcadores AERC</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f6f8fb; --card:#ffffff; --txt:#1f2933; --muted:#5b6776; --accent:#0d6efd; --border:#e3e8ef; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14181d; --card:#1c2128; --txt:#e6edf3; --muted:#9aa7b4; --accent:#6ea8fe; --border:#2d333b; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height:1.65; }
+  main { max-width: 820px; margin: 0 auto; padding: 40px 20px 64px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom: 28px; }
+  header img { width:56px; height:56px; border-radius:12px; }
+  h1 { font-size: 1.7rem; margin: 0; line-height:1.25; }
+  .fecha { color: var(--muted); font-size: .92rem; margin-top: 4px; }
+  section { background: var(--card); border:1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin-bottom: 18px; }
+  h2 { font-size: 1.15rem; margin: 0 0 10px; }
+  p, li { margin: 8px 0; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  .resumen { border-left: 4px solid var(--accent); }
+  .resumen strong { color: var(--accent); }
+  code { background: rgba(127,127,127,.16); padding: 1px 5px; border-radius: 5px; font-size: .94em; }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: .88rem; text-align:center; margin-top: 26px; }
+  @media (max-width: 560px) { main { padding: 24px 14px 48px; } section { padding: 18px 16px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon128.png" alt="Icono de Gestor de Marcadores AERC" width="56" height="56">
+    <div>
+      <h1>Política de Privacidad<br>Gestor de Marcadores AERC</h1>
+      <div class="fecha">Última actualización: 16 de diciembre de 2026</div>
+    </div>
+  </header>
+
+  <section class="resumen">
+    <h2>Resumen</h2>
+    <p><strong>Gestor de Marcadores AERC</strong> es una extensión para navegadores basados en Chromium que sustituye la página de nueva pestaña por un gestor de marcadores. <strong>No recopila, transmite, vende ni comparte datos personales.</strong> Todo lo que guardas permanece en tu navegador.</p>
+  </section>
+
+  <section>
+    <h2>1. Datos que almacena la extensión (solo en tu dispositivo)</h2>
+    <p>La extensión guarda en el almacenamiento local del navegador (<code>localStorage</code>) asociado a la propia extensión:</p>
+    <ul>
+      <li>Los marcadores que creas o importas: título, URL, descripción, etiquetas, carpeta, color, estado de favorito, contador de visitas y fecha de la última visita.</li>
+      <li>La estructura de carpetas y el orden personalizado.</li>
+      <li>Preferencias de la interfaz: tema claro/oscuro, modo de vista, orden de la lista, ancho del panel lateral y estado de las carpetas plegadas.</li>
+    </ul>
+    <p>Estos datos <strong>nunca salen de tu dispositivo</strong> y no se envían a ningún servidor del desarrollador ni de terceros. Puedes eliminarlos desinstalando la extensión, borrando los datos del navegador o usando la propia extensión (importar/reemplazar o eliminar marcadores).</p>
+  </section>
+
+  <section>
+    <h2>2. Datos que NO recopila</h2>
+    <ul>
+      <li>No solicita ni almacena datos de identidad, correo electrónico, ubicación ni datos financieros.</li>
+      <li>No lee ni transmite tu historial de navegación.</li>
+      <li>No utiliza análisis, estadísticas, cookies de seguimiento, publicidad ni cuentas de usuario.</li>
+      <li>No ejecuta código remoto ni descarga scripts externos.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Permiso «favicon»</h2>
+    <p>La extensión solicita únicamente el permiso <code>favicon</code>, que le permite mostrar el icono de cada marcador usando la caché local de iconos del navegador (<code>chrome-extension://&lt;id&gt;/_favicon/</code>). Esta consulta se resuelve <strong>localmente en tu navegador</strong>; no se envían dominios ni URLs a servicios externos de favicons. Si un sitio no tiene icono en la caché local, la extensión genera un avatar con la inicial del dominio en el propio dispositivo.</p>
+  </section>
+
+  <section>
+    <h2>4. Conexiones de red</h2>
+    <p>La extensión no realiza peticiones de red automáticas. Solo se accede a la red cuando tú lo decides:</p>
+    <ul>
+      <li>Al abrir un marcador o una carpeta de marcadores, el navegador navega a las direcciones elegidas.</li>
+      <li>Al elegir la opción «Buscar en Google», se abre Google con el texto que hayas escrito en el buscador.</li>
+    </ul>
+    <p>Esas navegaciones se rigen por las políticas de privacidad de los sitios que visites.</p>
+  </section>
+
+  <section>
+    <h2>5. Importar y exportar respaldos</h2>
+    <p>Los respaldos en JSON o HTML se generan y se leen localmente mediante las funciones de descarga y selección de archivos del navegador. Los archivos no se suben a ningún servidor.</p>
+  </section>
+
+  <section>
+    <h2>6. Menores y normativa</h2>
+    <p>La extensión no recopila datos personales de ningún usuario, incluidos menores, por lo que no se realiza tratamiento de datos sujeto al RGPD ni a otras normativas de protección de datos.</p>
+  </section>
+
+  <section>
+    <h2>7. Cambios en esta política</h2>
+    <p>Si en el futuro la extensión cambiara su forma de tratar los datos, se actualizará esta página y la fecha de «Última actualización» antes de publicar el cambio.</p>
+  </section>
+
+  <section>
+    <h2>8. Contacto</h2>
+    <p>Para cualquier duda sobre privacidad: <strong><a href="mailto:arnaldoruizpersonal@gmail.com">arnaldoruizpersonal@gmail.com</a></strong></p>
+  </section>
+
+  <section lang="en">
+    <h2>English summary</h2>
+    <p><strong>Gestor de Marcadores AERC</strong> is a new tab bookmark manager extension. It does <strong>not collect, transmit, sell, or share any personal data</strong>. Bookmarks, folders, tags and settings are stored only in the browser's local <code>localStorage</code>. The single <code>favicon</code> permission is used solely to read bookmark icons from the browser's local favicon cache via <code>_favicon</code>; no external favicon service is contacted. No analytics, ads, tracking or remote code are used. Network access only happens when the user opens a bookmark or explicitly searches on Google. Contact: <strong>arnaldoruizpersonal@gmail.com</strong>.</p>
+  </section>
+
+  <footer>Gestor de Marcadores AERC · Extensión para navegadores basados en Chromium</footer>
+</main>
+</body>
+</html>
