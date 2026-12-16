@@ -2,6 +2,9 @@
 
 Documento de apoyo para rellenar el formulario de la Chrome Web Store. Copia y pega cada campo.
 
+- **Repositorio público:** https://github.com/ArnaldoKingKrazy/gestor-marcadores-aerc
+- **Política de privacidad publicada:** https://arnaldokingkrazy.github.io/gestor-marcadores-aerc/
+
 ## 1. Datos del paquete
 
 - **Archivo a subir:** `../extension/dist/gestor-marcadores-aerc-v1.0.0.zip` (genéralo con `../extension/empaquetar.sh`).
@@ -16,7 +19,7 @@ Documento de apoyo para rellenar el formulario de la Chrome Web Store. Copia y p
   `Reemplaza la nueva pestaña con tu gestor de marcadores: carpetas anidadas, etiquetas, búsqueda, favoritos y respaldos.`
 - **Categoría:** Productividad (o Herramientas → Herramientas de productividad)
 - **Idioma:** Español
-- **Sitio web:** (opcional; si publicas la política en GitHub Pages, puedes usar esa URL)
+- **Sitio web:** https://arnaldokingkrazy.github.io/gestor-marcadores-aerc/
 
 ### Descripción detallada
 
@@ -49,7 +52,7 @@ PRIVACIDAD
 • Único permiso: «favicon», usado solo para mostrar el icono de cada marcador desde la caché local del navegador. Si un sitio no tiene icono en caché, se muestra un avatar local con la inicial del dominio.
 
 POLÍTICA DE PRIVACIDAD
-[PEGAR AQUÍ LA URL PÚBLICA DE privacidad.html]
+https://arnaldokingkrazy.github.io/gestor-marcadores-aerc/
 
 Empieza a organizar tus marcadores desde la primera pestaña nueva.
 ```
@@ -64,9 +67,8 @@ Empieza a organizar tus marcadores desde la primera pestaña nueva.
 - **¿Recopila datos del usuario?** No (la extensión no transmite datos fuera del dispositivo).
   - Si el formulario obliga a marcar categorías, la respuesta correcta sigue siendo **No recolecto ninguna de estas categorías**: los datos solo se guardan en `localStorage` local y no se envían a ninguna parte.
   - Certificaciones de uso limitado: marca las tres casillas (no vender datos, no usarlos para fines no relacionados con el propósito único y no usarlos para evaluar solvencia).
-- **URL de la política de privacidad:** publica `store/privacidad.html` (ver más abajo) y pega su URL pública.
-
-> Importante: antes de publicar, sustituye `TU_CORREO_DE_CONTACTO` en `privacidad.html` y `privacidad.md` por un correo real de contacto.
+- **URL de la política de privacidad:** https://arnaldokingkrazy.github.io/gestor-marcadores-aerc/
+- **Correo de contacto:** arnaldoruizpersonal@gmail.com (ya incluido en la política publicada).
 
 ## 4. Recursos gráficos
 
@@ -75,17 +77,17 @@ Empieza a organizar tus marcadores desde la primera pestaña nueva.
 - **Imagen promocional pequeña (440×280):** `store/promo-tile-440x280.png`.
 - La Chrome Web Store también permite un vídeo de YouTube y una imagen promocional grande (1400×560, opcional). No son obligatorios.
 
-## 5. Publicar la política de privacidad (GitHub Pages, gratis)
+## 5. Política de privacidad ya publicada
 
-La Chrome Web Store exige una URL pública para la política de privacidad. Opción rápida:
+La política está publicada con GitHub Pages en:
 
-1. Crea un repositorio público en GitHub (por ejemplo `privacidad-aerc`).
-2. Sube el contenido de `store/` (al menos `privacidad.html` e `icon128.png`; renombra `privacidad.html` a `index.html` o crea un índice que enlace a ella).
-3. En el repositorio: **Settings → Pages → Source: Deploy from a branch → main / (root)**.
-4. En unos minutos tendrás una URL tipo `https://<usuario>.github.io/privacidad-aerc/`.
-5. Pega esa URL en la ficha de la tienda.
+**https://arnaldokingkrazy.github.io/gestor-marcadores-aerc/**
 
-También sirve cualquier web propia, Google Sites, Notion público o un hosting estático.
+- Repositorio: https://github.com/ArnaldoKingKrazy/gestor-marcadores-aerc
+- Origen: `index.html` en la raíz del repositorio (copia de `store/privacidad.html`).
+- Correo de contacto: arnaldoruizpersonal@gmail.com
+
+Para actualizarla en el futuro: edita `index.html` (y `store/privacidad.html`/`privacidad.md`), haz commit y push a `main`; GitHub Pages se regenera automáticamente.
 
 ## 6. Pasos para subir la extensión
 
@@ -99,10 +101,10 @@ También sirve cualquier web propia, Google Sites, Notion público o un hosting 
 
 ## 7. Lista de verificación final
 
-- [ ] `manifest.json` con `manifest_version: 3`, versión `1.0.0`, descripción ≤ 132 caracteres e iconos 16/48/128 reales.
-- [ ] Sin scripts inline, sin `eval`, sin CDN externos en `newtab.html`.
-- [ ] Único permiso `favicon`; sin permisos de historial, pestañas ni host.
-- [ ] `privacidad.html` publicada y `TU_CORREO_DE_CONTACTO` sustituido.
-- [ ] ZIP limpio generado con `empaquetar.sh` (sin `.pem`, `.crx` ni `.sh`).
-- [ ] 5 capturas 1280×800 + icono 128×128 + mosaico 440×280.
-- [ ] Textos de la ficha copiados y datos de privacidad rellenados.
+- [x] `manifest.json` con `manifest_version: 3`, versión `1.0.0`, descripción ≤ 132 caracteres e iconos 16/48/128 reales.
+- [x] Sin scripts inline, sin `eval`, sin CDN externos en `newtab.html`.
+- [x] Único permiso `favicon`; sin permisos de historial, pestañas ni host.
+- [x] `privacidad.html` publicada en https://arnaldokingkrazy.github.io/gestor-marcadores-aerc/ con el correo arnaldoruizpersonal@gmail.com.
+- [x] ZIP limpio generado con `empaquetar.sh` (sin `.pem`, `.crx` ni `.sh`).
+- [x] 5 capturas 1280×800 + icono 128×128 + mosaico 440×280.
+- [ ] Textos de la ficha copiados en el formulario y datos de privacidad rellenados (marcar «no recopilo datos» y «sin código remoto»).

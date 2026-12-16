@@ -18,7 +18,7 @@ Reemplaza la página de nueva pestaña con un gestor de marcadores 100 % local: 
 - Único permiso: `favicon`. Se usa para leer el icono de cada marcador desde la caché local del navegador mediante `chrome-extension://<id>/_favicon/`.
 - No solicita permisos de historial, pestañas ni acceso a sitios web, y no usa scripts remotos.
 - Los marcadores, carpetas y ajustes se guardan solo en `localStorage` del navegador. Si un sitio no tiene icono en caché, se muestra un avatar local con la inicial del dominio; no se consultan servicios externos de favicons.
-- La política de privacidad para la tienda está en `../store/privacidad.html` (y `../store/privacidad.md`).
+- La política de privacidad para la tienda está publicada en https://arnaldokingkrazy.github.io/gestor-marcadores-aerc/ (fuente en `../store/privacidad.html` y `../store/privacidad.md`).
 
 ## Instalación para desarrollo
 
