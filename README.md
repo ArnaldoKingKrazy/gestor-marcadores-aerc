@@ -12,7 +12,7 @@ Extensión de navegador (Manifest V3) que reemplaza la página de nueva pestaña
 - `extension/gestor-marcadores-aerc-extension/`: código fuente de la extensión (Manifest V3, sin CDN ni código remoto).
 - `extension/dist/gestor-marcadores-aerc-v1.0.0.zip`: paquete listo para subir a la Chrome Web Store.
 - `extension/empaquetar.sh`: script que regenera el ZIP de la tienda.
-- `store/`: ficha de tienda, política de privacidad, capturas 1280×800, icono 128×128 e imagen promocional 440×280.
+- `store/`: ficha de tienda, política de privacidad, icono 128×128, imagen promocional 440×280, 5 capturas para la tienda (`store/screenshots/`) y galería completa de 19 capturas (`store/capturas/`).
 - `index.html`: política de privacidad publicada con GitHub Pages.
 
 ## Privacidad
